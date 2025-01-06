@@ -1,0 +1,1 @@
+欢迎访问 MobaXterm_License_Generator 的 Wiki
